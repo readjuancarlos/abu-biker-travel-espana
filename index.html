@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spain Road Trip 2026 · A Journey for Dad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ---------- Reset & Base ---------- */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  :root {
+    --terra: #b8412e;
+    --terra-deep: #8a2e1f;
+    --saffron: #d99524;
+    --gold: #f0b541;
+    --sand: #f7f1e8;
+    --cream: #fbf6ec;
+    --bone: #ecdfc8;
+    --olive: #6b7d4b;
+    --sea: #1c4e80;
+    --sea-deep: #0f3057;
+    --ink: #2c2418;
+    --ink-soft: #5b4f3e;
+    --line: #d8c9aa;
+    --shadow: 0 8px 32px rgba(44,36,24,.12);
+    --shadow-lg: 0 24px 60px rgba(44,36,24,.18);
+  }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.6;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4, .serif { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+  a { color: var(--terra-deep); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img { max-width: 100%; display: block; }
+
+  /* ---------- Nav ---------- */
+  nav.top {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(251, 246, 236, 0.85);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(184, 65, 46, 0.12);
+    padding: 14px 0;
+  }
+  nav.top .wrap {
+    max-width: 1200px; margin: 0 auto; padding: 0 32px;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  }
+  nav.top .brand {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 22px; color: var(--terra-deep); letter-spacing: 0.02em;
+  }
+  nav.top .brand span { color: var(--ink-soft); font-weight: 400; font-style: italic; }
+  nav.top ul { list-style: none; display: flex; gap: 28px; }
+  nav.top ul a {
+    color: var(--ink); text-decoration: none; font-size: 14px;
+    font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  nav.top ul a:hover { color: var(--terra); }
+  @media (max-width: 760px) {
+    nav.top ul { display: none; }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative; min-height: 100vh;
+    display: flex; align-items: flex-end;
+    background-image:
+      linear-gradient(to bottom, rgba(15,48,87,0.05) 0%, rgba(15,48,87,0.15) 40%, rgba(44,36,24,0.85) 100%),
+      url('https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Casas_Colgadas.jpg/1280px-Casas_Colgadas.jpg');
+    background-size: cover; background-position: center;
+    color: var(--cream);
+    padding: 120px 32px 64px;
+  }
+  .hero .wrap { max-width: 1200px; margin: 0 auto; width: 100%; }
+  .hero .kicker {
+    display: inline-block; padding: 6px 14px; margin-bottom: 28px;
+    background: rgba(240, 181, 65, 0.95); color: var(--ink);
+    font-size: 12px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase;
+    border-radius: 2px;
+  }
+  .hero h1 {
+    font-size: clamp(48px, 8vw, 104px); line-height: 0.95;
+    font-weight: 500; color: var(--cream);
+    margin-bottom: 24px; max-width: 900px;
+  }
+  .hero h1 em { font-style: italic; color: var(--gold); font-weight: 400; }
+  .hero .sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(20px, 2.4vw, 28px); font-style: italic;
+    color: var(--bone); max-width: 700px; margin-bottom: 40px;
+  }
+  .hero .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+    max-width: 800px;
+    padding: 24px 0; border-top: 1px solid rgba(255,255,255,0.2);
+  }
+  .hero .stat .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px; font-weight: 600; color: var(--gold);
+    line-height: 1;
+  }
+  .hero .stat .lbl {
+    font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--bone); margin-top: 6px;
+  }
+  @media (max-width: 600px) {
+    .hero .stats { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* ---------- Sections ---------- */
+  section { padding: 96px 32px; }
+  section .wrap { max-width: 1200px; margin: 0 auto; }
+  .section-kicker {
+    font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--terra); font-weight: 600; margin-bottom: 16px;
+  }
+  .section-title {
+    font-size: clamp(36px, 5vw, 56px); line-height: 1.05;
+    margin-bottom: 24px; color: var(--ink);
+  }
+  .section-title em { font-style: italic; color: var(--terra); }
+  .section-intro {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; line-height: 1.5; color: var(--ink-soft);
+    max-width: 720px; margin-bottom: 56px;
+    font-style: italic;
+  }
+
+  /* ---------- Overview / Route SVG ---------- */
+  .overview { background: var(--sand); }
+  .overview-grid {
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px;
+    align-items: center;
+  }
+  @media (max-width: 900px) { .overview-grid { grid-template-columns: 1fr; gap: 40px; } }
+  .route-svg {
+    background: var(--cream);
+    border-radius: 12px; padding: 24px;
+    box-shadow: var(--shadow);
+  }
+  .route-svg svg { width: 100%; height: auto; }
+  .route-stops {
+    list-style: none; display: flex; flex-direction: column; gap: 8px;
+  }
+  .route-stops li {
+    display: grid; grid-template-columns: 100px 1fr auto; gap: 16px;
+    align-items: center;
+    padding: 14px 20px; background: var(--cream); border-radius: 8px;
+    border-left: 4px solid var(--terra); font-size: 15px;
+  }
+  .route-stops li .when { color: var(--ink-soft); font-size: 13px; font-weight: 500; }
+  .route-stops li .where { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; }
+  .route-stops li .nights { font-size: 12px; color: var(--terra); font-weight: 600; letter-spacing: 0.08em; }
+
+  /* ---------- Calendar ---------- */
+  .calendar { background: var(--cream); }
+  .cal-grid {
+    display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px;
+    background: var(--bone); padding: 6px; border-radius: 12px;
+  }
+  .cal-head {
+    background: transparent; text-align: center; padding: 12px 0;
+    font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--ink-soft); font-weight: 600;
+  }
+  .cal-cell {
+    aspect-ratio: 1 / 1.05;
+    background: var(--cream); border-radius: 6px; padding: 8px;
+    display: flex; flex-direction: column;
+    font-size: 12px; color: var(--ink-soft);
+    min-height: 88px; position: relative;
+  }
+  .cal-cell.empty { background: transparent; }
+  .cal-cell .d { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 500; line-height: 1; color: var(--ink); }
+  .cal-cell.trip {
+    background: linear-gradient(140deg, var(--gold), var(--saffron));
+    color: var(--ink); box-shadow: var(--shadow);
+  }
+  .cal-cell.trip .d { color: var(--terra-deep); font-weight: 600; }
+  .cal-cell.trip .city {
+    font-size: 11px; font-weight: 600; margin-top: auto;
+    color: var(--ink); letter-spacing: 0.03em;
+  }
+  .cal-cell.trip .badge {
+    position: absolute; top: 6px; right: 6px;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: var(--terra); color: var(--cream);
+    font-size: 10px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .cal-cell.drive { background: linear-gradient(140deg, var(--sea), var(--sea-deep)); color: var(--cream); }
+  .cal-cell.drive .d { color: var(--gold); }
+  .cal-cell.drive .city { color: var(--bone); }
+  .cal-cell.drive .badge { background: var(--gold); color: var(--sea-deep); }
+
+  .cal-legend {
+    display: flex; gap: 24px; margin-top: 24px; flex-wrap: wrap;
+    font-size: 13px; color: var(--ink-soft);
+  }
+  .cal-legend .swatch {
+    display: inline-block; width: 14px; height: 14px; border-radius: 3px;
+    vertical-align: middle; margin-right: 6px;
+  }
+  @media (max-width: 700px) {
+    .cal-cell { min-height: 60px; padding: 5px; }
+    .cal-cell .d { font-size: 16px; }
+    .cal-cell .city { font-size: 9px; }
+  }
+
+  /* ---------- Themes ---------- */
+  .themes { background: var(--ink); color: var(--cream); }
+  .themes .section-title { color: var(--cream); }
+  .themes .section-title em { color: var(--gold); }
+  .themes .section-intro { color: var(--bone); }
+  .themes .section-kicker { color: var(--gold); }
+  .theme-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  }
+  @media (max-width: 900px) { .theme-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) { .theme-grid { grid-template-columns: 1fr; } }
+  .theme-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(240, 181, 65, 0.15);
+    padding: 32px; border-radius: 10px;
+    transition: transform 0.3s, border-color 0.3s;
+  }
+  .theme-card:hover { transform: translateY(-4px); border-color: rgba(240, 181, 65, 0.4); }
+  .theme-icon {
+    width: 52px; height: 52px; margin-bottom: 20px;
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, var(--saffron), var(--terra));
+    border-radius: 50%; color: var(--cream);
+  }
+  .theme-card h3 { font-size: 26px; margin-bottom: 12px; color: var(--cream); }
+  .theme-card p { color: var(--bone); font-size: 14px; line-height: 1.65; margin-bottom: 14px; }
+  .theme-stops { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+
+  /* ---------- Itinerary timeline ---------- */
+  .itinerary { background: var(--cream); padding-bottom: 120px; }
+  .day-block {
+    display: grid; grid-template-columns: 200px 1fr; gap: 48px;
+    margin-bottom: 96px; align-items: start;
+  }
+  @media (max-width: 800px) { .day-block { grid-template-columns: 1fr; gap: 24px; } }
+  .day-marker {
+    position: sticky; top: 100px;
+    padding-top: 8px; border-top: 3px solid var(--terra);
+  }
+  .day-marker .daynum {
+    font-family: 'Cormorant Garamond', serif; font-size: 14px;
+    letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600;
+    color: var(--terra); margin-bottom: 8px;
+  }
+  .day-marker .daydate {
+    font-family: 'Cormorant Garamond', serif; font-size: 36px;
+    line-height: 1.05; font-weight: 500; color: var(--ink);
+  }
+  .day-marker .dayweek {
+    font-size: 13px; color: var(--ink-soft); letter-spacing: 0.06em; text-transform: uppercase;
+    margin-top: 4px;
+  }
+  .day-card {
+    background: var(--cream); border-radius: 14px; overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .day-hero {
+    position: relative; height: 380px; overflow: hidden;
+  }
+  .day-hero img { width: 100%; height: 100%; object-fit: cover; }
+  .day-hero .label {
+    position: absolute; left: 32px; bottom: 28px;
+    color: var(--cream);
+  }
+  .day-hero::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(44,36,24,0.85) 0%, rgba(44,36,24,0) 55%);
+  }
+  .day-hero .label { z-index: 2; }
+  .day-hero .city {
+    font-family: 'Cormorant Garamond', serif; font-size: 56px; line-height: 1; font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .day-hero .meta {
+    font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gold); font-weight: 600;
+  }
+  .day-body { padding: 36px 40px 40px; }
+  @media (max-width: 600px) {
+    .day-hero { height: 280px; }
+    .day-hero .city { font-size: 38px; }
+    .day-body { padding: 24px; }
+  }
+
+  .drive-info {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+    padding: 18px 22px; margin-bottom: 28px;
+    background: var(--sand); border-radius: 10px;
+    border-left: 4px solid var(--saffron);
+  }
+  .drive-info .item .lbl {
+    font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--ink-soft); margin-bottom: 4px; font-weight: 600;
+  }
+  .drive-info .item .val {
+    font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 600; color: var(--ink);
+    line-height: 1.2;
+  }
+  @media (max-width: 600px) { .drive-info { grid-template-columns: 1fr 1fr; } .drive-info .item:last-child { grid-column: 1 / -1; } }
+
+  .day-section { margin-bottom: 28px; }
+  .day-section h4 {
+    font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--terra); font-weight: 700; margin-bottom: 14px;
+    padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  }
+  .day-section p { color: var(--ink-soft); font-size: 15px; }
+  .sight-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+  }
+  .sight {
+    background: var(--sand); border-radius: 8px; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .sight img { width: 100%; height: 140px; object-fit: cover; }
+  .sight .body { padding: 14px 16px; }
+  .sight .name {
+    font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 600; color: var(--ink);
+    line-height: 1.2; margin-bottom: 6px;
+  }
+  .sight .desc { font-size: 13px; color: var(--ink-soft); line-height: 1.5; }
+
+  .tip-box {
+    background: linear-gradient(135deg, var(--sea-deep), var(--sea));
+    color: var(--cream); padding: 22px 26px; border-radius: 10px;
+    margin-top: 20px;
+  }
+  .tip-box .tip-label {
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--gold); font-weight: 700; margin-bottom: 8px;
+  }
+  .tip-box p { color: var(--bone); font-size: 14px; line-height: 1.6; }
+
+  .stops-list {
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .stops-list .stop {
+    display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: start;
+    padding: 14px 0; border-bottom: 1px dashed var(--line);
+  }
+  .stops-list .stop:last-child { border-bottom: none; }
+  .stops-list .stop .pin {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--terra); color: var(--cream);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 700; flex-shrink: 0;
+  }
+  .stops-list .stop .name { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 600; color: var(--ink); }
+  .stops-list .stop .what { font-size: 14px; color: var(--ink-soft); margin-top: 2px; }
+
+  /* ---------- Driving advice ---------- */
+  .advice { background: var(--bone); }
+  .advice-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  }
+  @media (max-width: 800px) { .advice-grid { grid-template-columns: 1fr; } }
+  .advice-card {
+    background: var(--cream); padding: 32px; border-radius: 12px;
+    box-shadow: var(--shadow);
+  }
+  .advice-card h3 {
+    font-size: 24px; margin-bottom: 16px; color: var(--terra-deep);
+  }
+  .advice-card ul {
+    list-style: none; display: flex; flex-direction: column; gap: 10px;
+  }
+  .advice-card li {
+    padding-left: 22px; position: relative;
+    font-size: 14px; color: var(--ink-soft); line-height: 1.55;
+  }
+  .advice-card li::before {
+    content: '◆'; position: absolute; left: 0; top: 0; color: var(--saffron); font-size: 10px;
+  }
+
+  /* ---------- Closing note ---------- */
+  .closing {
+    background: linear-gradient(135deg, var(--terra-deep), var(--terra));
+    color: var(--cream); text-align: center;
+  }
+  .closing .wrap { max-width: 800px; }
+  .closing h2 { font-size: clamp(40px, 6vw, 64px); color: var(--cream); margin-bottom: 24px; }
+  .closing h2 em { color: var(--gold); font-style: italic; }
+  .closing p {
+    font-family: 'Cormorant Garamond', serif; font-size: 22px;
+    color: var(--bone); font-style: italic; line-height: 1.5;
+  }
+  .closing .sig {
+    margin-top: 40px; font-size: 13px; letter-spacing: 0.15em;
+    text-transform: uppercase; color: var(--gold); font-weight: 600;
+    font-style: normal; font-family: 'Inter', sans-serif;
+  }
+
+  footer.tiny {
+    text-align: center; padding: 32px; background: var(--ink);
+    color: var(--ink-soft); font-size: 12px;
+  }
+  footer.tiny a { color: var(--gold); }
+
+  /* ---------- Decorative ornaments ---------- */
+  .orn {
+    display: flex; align-items: center; gap: 14px;
+    color: var(--terra); margin-bottom: 12px;
+    font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  }
+  .orn::before, .orn::after {
+    content: ''; flex: 1; height: 1px; background: currentColor; opacity: 0.4;
+  }
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <div class="brand">España <span>· 2026</span></div>
+    <ul>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#calendar">Calendar</a></li>
+      <li><a href="#themes">Themes</a></li>
+      <li><a href="#days">Days</a></li>
+      <li><a href="#tips">Tips</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">May 16 — May 26 · 2026</span>
+    <h1>A Road Trip Through <em>Old Spain</em>.</h1>
+    <p class="sub">From the hanging houses of Cuenca to the Mezquita of Córdoba — a slow, scenic drive through Mudéjar towers, Mediterranean shores, and the white villages of Andalucía.</p>
+    <div class="stats">
+      <div class="stat"><div class="num">10</div><div class="lbl">Nights</div></div>
+      <div class="stat"><div class="num">6</div><div class="lbl">Cities</div></div>
+      <div class="stat"><div class="num">~1,450</div><div class="lbl">Kilometers</div></div>
+      <div class="stat"><div class="num">5</div><div class="lbl">Driving Days</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- OVERVIEW -->
+<section id="overview" class="overview">
+  <div class="wrap">
+    <div class="section-kicker">The Journey</div>
+    <h2 class="section-title">Six stops, <em>three regions</em>, one classic Spanish loop.</h2>
+    <p class="section-intro">The route threads from inland Castilla–La Mancha into Aragón's Mudéjar country, drops to the Mediterranean coast in Valencia, then crosses south into Andalucía's mountains and white villages — ending in the Moorish heart of Córdoba.</p>
+
+    <div class="overview-grid">
+      <div class="route-svg">
+        <svg viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" aria-label="Trip route diagram">
+          <!-- Background -->
+          <rect width="600" height="500" fill="#f7f1e8"/>
+          <!-- Subtle compass -->
+          <g transform="translate(540,60)" opacity="0.35" font-family="Cormorant Garamond" font-size="14" fill="#8a2e1f">
+            <circle cx="0" cy="0" r="28" fill="none" stroke="#b8412e" stroke-width="0.8"/>
+            <text x="0" y="-32" text-anchor="middle" font-weight="700">N</text>
+            <line x1="0" y1="-22" x2="0" y2="-12" stroke="#b8412e" stroke-width="1.5"/>
+          </g>
+          <!-- Route line (connecting all stops) -->
+          <path d="M 270,150 Q 320,135 360,160 Q 400,200 380,240 Q 280,310 180,360 Q 150,395 170,425 Q 130,440 130,425 Q 195,395 210,335"
+                fill="none" stroke="#b8412e" stroke-width="2.5" stroke-dasharray="6,5" stroke-linecap="round" opacity="0.7"/>
+          <!-- Decorative little plane/arrows can be omitted; use dots -->
+          <!-- Stop labels and dots -->
+          <g font-family="Cormorant Garamond" font-size="18" fill="#2c2418">
+            <!-- Cuenca -->
+            <circle cx="270" cy="150" r="9" fill="#d99524" stroke="#8a2e1f" stroke-width="2"/>
+            <text x="258" y="138" text-anchor="end" font-weight="600">Cuenca</text>
+            <text x="258" y="152" text-anchor="end" font-size="11" fill="#5b4f3e">May 16 · 1 night</text>
+            <!-- Teruel -->
+            <circle cx="360" cy="160" r="9" fill="#d99524" stroke="#8a2e1f" stroke-width="2"/>
+            <text x="375" y="155" font-weight="600">Teruel</text>
+            <text x="375" y="170" font-size="11" fill="#5b4f3e">May 17 · 1 night</text>
+            <!-- Valencia -->
+            <circle cx="380" cy="240" r="11" fill="#b8412e" stroke="#8a2e1f" stroke-width="2"/>
+            <text x="395" y="240" font-weight="700" font-size="20">Valencia</text>
+            <text x="395" y="256" font-size="11" fill="#5b4f3e">May 18 · 3 nights</text>
+            <!-- Ronda -->
+            <circle cx="180" cy="360" r="9" fill="#d99524" stroke="#8a2e1f" stroke-width="2"/>
+            <text x="168" y="355" text-anchor="end" font-weight="600">Ronda</text>
+            <text x="168" y="370" text-anchor="end" font-size="11" fill="#5b4f3e">May 21 · 1 night</text>
+            <!-- Arcos -->
+            <circle cx="130" cy="425" r="9" fill="#d99524" stroke="#8a2e1f" stroke-width="2"/>
+            <text x="118" y="422" text-anchor="end" font-weight="600">Arcos</text>
+            <text x="118" y="437" text-anchor="end" font-size="11" fill="#5b4f3e">May 22 · 1 night</text>
+            <!-- Cordoba -->
+            <circle cx="210" cy="335" r="11" fill="#b8412e" stroke="#8a2e1f" stroke-width="2"/>
+            <text x="222" y="335" font-weight="700" font-size="20">Córdoba</text>
+            <text x="222" y="351" font-size="11" fill="#5b4f3e">May 23 · 3 nights</text>
+          </g>
+          <!-- Region labels -->
+          <g font-family="Inter" font-size="10" fill="#6b7d4b" letter-spacing="2" font-weight="600">
+            <text x="300" y="80" text-anchor="middle">CASTILLA · ARAGÓN</text>
+            <text x="450" y="300" text-anchor="middle" transform="rotate(0 450 300)">MEDITERRANEAN</text>
+            <text x="180" y="475" text-anchor="middle">ANDALUCÍA</text>
+          </g>
+          <!-- Decorative title -->
+          <text x="30" y="40" font-family="Cormorant Garamond" font-size="20" font-style="italic" fill="#8a2e1f">The Route</text>
+          <line x1="30" y1="48" x2="100" y2="48" stroke="#b8412e" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <ul class="route-stops">
+        <li>
+          <span class="when">Sat · May 16</span>
+          <span class="where">Cuenca</span>
+          <span class="nights">1 NIGHT</span>
+        </li>
+        <li>
+          <span class="when">Sun · May 17</span>
+          <span class="where">Teruel</span>
+          <span class="nights">1 NIGHT</span>
+        </li>
+        <li>
+          <span class="when">Mon · May 18</span>
+          <span class="where">Valencia</span>
+          <span class="nights">3 NIGHTS</span>
+        </li>
+        <li>
+          <span class="when">Thu · May 21</span>
+          <span class="where">Ronda</span>
+          <span class="nights">1 NIGHT</span>
+        </li>
+        <li>
+          <span class="when">Fri · May 22</span>
+          <span class="where">Arcos de la Frontera</span>
+          <span class="nights">1 NIGHT</span>
+        </li>
+        <li>
+          <span class="when">Sat · May 23</span>
+          <span class="where">Córdoba</span>
+          <span class="nights">3 NIGHTS</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CALENDAR -->
+<section id="calendar" class="calendar">
+  <div class="wrap">
+    <div class="section-kicker">May 2026</div>
+    <h2 class="section-title">The trip <em>at a glance</em>.</h2>
+    <p class="section-intro">Golden cells are settled nights in a city. Blue cells are driving days — the journeys between, where the real road trip unfolds.</p>
+
+    <div class="cal-grid">
+      <div class="cal-head">Mon</div><div class="cal-head">Tue</div><div class="cal-head">Wed</div>
+      <div class="cal-head">Thu</div><div class="cal-head">Fri</div><div class="cal-head">Sat</div><div class="cal-head">Sun</div>
+
+      <!-- Week 1: May 1-3 -->
+      <div class="cal-cell empty"></div><div class="cal-cell empty"></div><div class="cal-cell empty"></div>
+      <div class="cal-cell empty"></div><div class="cal-cell"><div class="d">1</div></div>
+      <div class="cal-cell"><div class="d">2</div></div><div class="cal-cell"><div class="d">3</div></div>
+
+      <!-- Week 2: May 4-10 -->
+      <div class="cal-cell"><div class="d">4</div></div><div class="cal-cell"><div class="d">5</div></div>
+      <div class="cal-cell"><div class="d">6</div></div><div class="cal-cell"><div class="d">7</div></div>
+      <div class="cal-cell"><div class="d">8</div></div><div class="cal-cell"><div class="d">9</div></div>
+      <div class="cal-cell"><div class="d">10</div></div>
+
+      <!-- Week 3: May 11-17 -->
+      <div class="cal-cell"><div class="d">11</div></div><div class="cal-cell"><div class="d">12</div></div>
+      <div class="cal-cell"><div class="d">13</div></div><div class="cal-cell"><div class="d">14</div></div>
+      <div class="cal-cell"><div class="d">15</div></div>
+      <div class="cal-cell trip"><span class="badge">1</span><div class="d">16</div><div class="city">Cuenca</div></div>
+      <div class="cal-cell drive"><span class="badge">2</span><div class="d">17</div><div class="city">→ Teruel</div></div>
+
+      <!-- Week 4: May 18-24 -->
+      <div class="cal-cell drive"><span class="badge">3</span><div class="d">18</div><div class="city">→ Valencia</div></div>
+      <div class="cal-cell trip"><span class="badge">4</span><div class="d">19</div><div class="city">Valencia</div></div>
+      <div class="cal-cell trip"><span class="badge">5</span><div class="d">20</div><div class="city">Valencia</div></div>
+      <div class="cal-cell drive"><span class="badge">6</span><div class="d">21</div><div class="city">→ Ronda</div></div>
+      <div class="cal-cell drive"><span class="badge">7</span><div class="d">22</div><div class="city">→ Arcos</div></div>
+      <div class="cal-cell drive"><span class="badge">8</span><div class="d">23</div><div class="city">→ Córdoba</div></div>
+      <div class="cal-cell trip"><span class="badge">9</span><div class="d">24</div><div class="city">Córdoba</div></div>
+
+      <!-- Week 5: May 25-31 -->
+      <div class="cal-cell trip"><span class="badge">10</span><div class="d">25</div><div class="city">Córdoba</div></div>
+      <div class="cal-cell"><div class="d">26</div></div>
+      <div class="cal-cell"><div class="d">27</div></div><div class="cal-cell"><div class="d">28</div></div>
+      <div class="cal-cell"><div class="d">29</div></div><div class="cal-cell"><div class="d">30</div></div>
+      <div class="cal-cell"><div class="d">31</div></div>
+    </div>
+
+    <div class="cal-legend">
+      <span><span class="swatch" style="background: linear-gradient(140deg, #f0b541, #d99524);"></span>Night in a city</span>
+      <span><span class="swatch" style="background: linear-gradient(140deg, #1c4e80, #0f3057);"></span>Driving day</span>
+      <span><span class="swatch" style="background: var(--terra); color: var(--cream); text-align:center; line-height:14px; font-size: 9px; font-weight: 700;">#</span>Trip day number</span>
+    </div>
+  </div>
+</section>
+
+<!-- THEMES -->
+<section id="themes" class="themes">
+  <div class="wrap">
+    <div class="section-kicker">Threads of the Journey</div>
+    <h2 class="section-title">Seven Spains, <em>one road</em>.</h2>
+    <p class="section-intro">Each stop on the route belongs to a different Spain. Watch for these threads as you drive — they're the architecture of the trip.</p>
+
+    <div class="theme-grid">
+
+      <div class="theme-card">
+        <div class="theme-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 12h.01M15 12h.01"/></svg>
+        </div>
+        <h3>Cliff Towns &amp; Hanging Houses</h3>
+        <p>Towns built on the edge of gorges and rivers — Cuenca's casas colgadas hovering above the Huécar, Ronda perched on its tajo, Arcos crowning a vertical cliff.</p>
+        <div class="theme-stops">Cuenca · Ronda · Arcos</div>
+      </div>
+
+      <div class="theme-card">
+        <div class="theme-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 22h20M5 22V10l7-7 7 7v12M9 22v-5M15 22v-5M9 13h6M9 17h6"/></svg>
+        </div>
+        <h3>Mudéjar &amp; Moorish Spain</h3>
+        <p>The brick towers of Teruel and the endless arches of Córdoba's Mezquita — eight centuries of Islamic craftsmanship woven into Christian Spain.</p>
+        <div class="theme-stops">Teruel · Córdoba</div>
+      </div>
+
+      <div class="theme-card">
+        <div class="theme-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3>The Pueblos Blancos</h3>
+        <p>Andalucía's whitewashed villages cling to crags and reservoirs — Setenil tucked beneath an overhanging rock, Zahara above its turquoise lake, Grazalema in the sierra.</p>
+        <div class="theme-stops">Setenil · Zahara · Grazalema · Arcos</div>
+      </div>
+
+      <div class="theme-card">
+        <div class="theme-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 6c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
+        </div>
+        <h3>The Mediterranean Coast</h3>
+        <p>Valencia's beaches and orange groves, the Roman theater at Sagunto, and the coastal AP-7 unfurling toward Andalucía — sea light, palm shadows, and salt air.</p>
+        <div class="theme-stops">Sagunto · Valencia · Coast drive</div>
+      </div>
+
+      <div class="theme-card">
+        <div class="theme-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg>
+        </div>
+        <h3>Wild Landscapes</h3>
+        <p>Pine forests of the Serranía de Cuenca, the pink rock of Albarracín, the karst limestone of El Torcal — Spain's interior is far emptier and stranger than its reputation.</p>
+        <div class="theme-stops">Serranía · Albarracín · El Torcal</div>
+      </div>
+
+      <div class="theme-card">
+        <div class="theme-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3>Slow Spain</h3>
+        <p>Three-night stops in Valencia and Córdoba give the trip its breath — time for a long lunch, a second visit to a favorite plaza, an evening with no driving ahead.</p>
+        <div class="theme-stops">Valencia · Córdoba</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DAY BY DAY -->
+<section id="days" class="itinerary">
+  <div class="wrap">
+    <div class="section-kicker">The Itinerary</div>
+    <h2 class="section-title">Day by day, <em>kilometer by kilometer</em>.</h2>
+    <p class="section-intro">Every leg laid out: the road to take, the stops to make, the sights waiting on arrival, and a pro tip for each day.</p>
+
+    <!-- DAY 1 -->
+    <div class="day-block">
+      <aside class="day-marker">
+        <div class="daynum">Day 01</div>
+        <div class="daydate">May 16</div>
+        <div class="dayweek">Saturday</div>
+      </aside>
+      <article class="day-card">
+        <div class="day-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Casas_Colgadas.jpg/1280px-Casas_Colgadas.jpg" alt="Casas Colgadas, Cuenca">
+          <div class="label"><div class="meta">Arrive · 1 night</div><div class="city">Cuenca</div></div>
+        </div>
+        <div class="day-body">
+          <p style="font-family: 'Cormorant Garamond', serif; font-size: 21px; font-style: italic; color: var(--ink-soft); margin-bottom: 28px;">Settle into the medieval old town. The hanging houses are most beautiful in late afternoon light, when the cliffs of the Huécar gorge glow honey-gold.</p>
+
+          <div class="day-section">
+            <h4>Evening Walking Tour</h4>
+            <div class="sight-grid">
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Casas_Colgadas.jpg/1280px-Casas_Colgadas.jpg" alt="Casas Colgadas">
+                <div class="body">
+                  <div class="name">Casas Colgadas</div>
+                  <div class="desc">The famous "hanging houses" cantilevered over the gorge. Best photographed from across the river.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Cuenca._ST._Paul%27s_Bridge._Castilla_-_La_Mancha._Spain_%284340400077%29.jpg/1280px-Cuenca._ST._Paul%27s_Bridge._Castilla_-_La_Mancha._Spain_%284340400077%29.jpg" alt="Puente de San Pablo">
+                <div class="body">
+                  <div class="name">Puente de San Pablo</div>
+                  <div class="desc">The iron footbridge across the gorge — the classic vantage for sunset over the Casas Colgadas.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Casas_Colgadas_de_Cuenca_%28cropped%29.jpg/1280px-Casas_Colgadas_de_Cuenca_%28cropped%29.jpg" alt="Cuenca old town">
+                <div class="body">
+                  <div class="name">Cathedral &amp; Old Town</div>
+                  <div class="desc">Plaza Mayor, the Gothic-Norman cathedral, and the climb to the old castle ruins for panoramic views.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tip-box">
+            <div class="tip-label">Tip for the evening</div>
+            <p>Park outside the historic center — the streets up to the old town are tight and steep. Most hotels in the casco antiguo can advise on the nearest legal parking.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DAY 2 -->
+    <div class="day-block">
+      <aside class="day-marker">
+        <div class="daynum">Day 02</div>
+        <div class="daydate">May 17</div>
+        <div class="dayweek">Sunday</div>
+      </aside>
+      <article class="day-card">
+        <div class="day-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Albarrac%C3%ADn%2C_Teruel%2C_Espa%C3%B1a%2C_2014-01-10%2C_DD_120.JPG/1280px-Albarrac%C3%ADn%2C_Teruel%2C_Espa%C3%B1a%2C_2014-01-10%2C_DD_120.JPG" alt="Albarracín">
+          <div class="label"><div class="meta">Cuenca → Teruel · via Albarracín</div><div class="city">The Pine Road</div></div>
+        </div>
+        <div class="day-body">
+
+          <div class="drive-info">
+            <div class="item"><div class="lbl">Distance</div><div class="val">~190 km</div></div>
+            <div class="item"><div class="lbl">Drive Time</div><div class="val">3.5 – 4.5 hrs</div></div>
+            <div class="item"><div class="lbl">Road</div><div class="val">N-420 (scenic)</div></div>
+          </div>
+
+          <div class="day-section">
+            <h4>Route — Take the long way</h4>
+            <p>Leave Cuenca on the <strong>N-420 east</strong> through Cañete and across the Serranía de Cuenca, then continue toward Albarracín before dropping south to Teruel. Avoid the faster A-23 — this scenic inland route through pine forests, mountain valleys, and dramatic rock formations is one of the prettiest drives in inland Spain.</p>
+          </div>
+
+          <div class="day-section">
+            <h4>Stops along the way</h4>
+            <div class="stops-list">
+              <div class="stop">
+                <div class="pin">1</div>
+                <div>
+                  <div class="name">Serranía de Cuenca Natural Park</div>
+                  <div class="what">Pine forests, gorges, and viewpoints near Tragacete — worth a short detour if time allows.</div>
+                </div>
+              </div>
+              <div class="stop">
+                <div class="pin">2</div>
+                <div>
+                  <div class="name">Albarracín — the highlight</div>
+                  <div class="what">Pink medieval walls, narrow winding streets, a fortress above the river. Plan a couple of hours — many travelers call it Spain's most beautiful village.</div>
+                </div>
+              </div>
+              <div class="stop">
+                <div class="pin">3</div>
+                <div>
+                  <div class="name">Arrive Teruel</div>
+                  <div class="what">Check in at the <strong>Parador de Teruel</strong>. Save the Mudéjar towers and Plaza del Torico for the evening — they look spectacular floodlit at night.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-section">
+            <h4>In Teruel</h4>
+            <div class="sight-grid">
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Teruel_Cathedral_2024_-_South_fa%C3%A7ade.jpg/1280px-Teruel_Cathedral_2024_-_South_fa%C3%A7ade.jpg" alt="Teruel Cathedral">
+                <div class="body">
+                  <div class="name">Mudéjar Towers</div>
+                  <div class="desc">San Salvador, San Martín, the Cathedral — UNESCO-listed brick-and-ceramic minarets, unique to Aragón.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Plaza_del_Torico_%28Teruel%29.jpg/1280px-Plaza_del_Torico_%28Teruel%29.jpg" alt="Plaza del Torico">
+                <div class="body">
+                  <div class="name">Plaza del Torico</div>
+                  <div class="desc">The heart of the city, ringed by modernist façades and an outsized number of cafés for a town this size.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Teruel_Cathedral_2024_-_South_fa%C3%A7ade.jpg/1280px-Teruel_Cathedral_2024_-_South_fa%C3%A7ade.jpg" alt="Lovers of Teruel">
+                <div class="body">
+                  <div class="name">Lovers of Teruel</div>
+                  <div class="desc">The mausoleum next to San Pedro — a 13th-century love story that became Spain's Romeo and Juliet.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tip-box">
+            <div class="tip-label">Tip for the road</div>
+            <p>Start early — the detour through Albarracín deserves at least 90 minutes of unhurried walking, and the light on those pink walls is best mid-morning before the day-trip coaches arrive.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DAY 3 -->
+    <div class="day-block">
+      <aside class="day-marker">
+        <div class="daynum">Day 03</div>
+        <div class="daydate">May 18</div>
+        <div class="dayweek">Monday</div>
+      </aside>
+      <article class="day-card">
+        <div class="day-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Ciutat_de_les_Arts_i_les_Ci%C3%A8ncies.jpg/1280px-Ciutat_de_les_Arts_i_les_Ci%C3%A8ncies.jpg" alt="City of Arts and Sciences, Valencia">
+          <div class="label"><div class="meta">Teruel → Valencia · 3 nights</div><div class="city">Valencia</div></div>
+        </div>
+        <div class="day-body">
+
+          <div class="drive-info">
+            <div class="item"><div class="lbl">Distance</div><div class="val">~145 km</div></div>
+            <div class="item"><div class="lbl">Drive Time</div><div class="val">2 – 2.5 hrs</div></div>
+            <div class="item"><div class="lbl">Road</div><div class="val">A-23 → A-7</div></div>
+          </div>
+
+          <div class="day-section">
+            <h4>Route — Down to the Sea</h4>
+            <p>Take the <strong>A-23 south toward Sagunto</strong>. The landscape softens as you descend — pine and rock give way to citrus groves and Mediterranean light. Optional stop at <strong>Sagunto</strong> for its hilltop castle and Roman theater (about 30 km before Valencia).</p>
+          </div>
+
+          <div class="day-section">
+            <h4>Three nights in Valencia — what to see</h4>
+            <div class="sight-grid">
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Ciutat_de_les_Arts_i_les_Ci%C3%A8ncies.jpg/1280px-Ciutat_de_les_Arts_i_les_Ci%C3%A8ncies.jpg" alt="City of Arts">
+                <div class="body">
+                  <div class="name">Ciudad de las Artes y las Ciencias</div>
+                  <div class="desc">Calatrava's futuristic complex — go at golden hour and stay through blue hour, when the reflecting pools come alive.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Valencia_cathedral_2022_-_north_fa%C3%A7ade_dawn.jpg/1280px-Valencia_cathedral_2022_-_north_fa%C3%A7ade_dawn.jpg" alt="Valencia Cathedral">
+                <div class="body">
+                  <div class="name">Valencia Cathedral &amp; Plaza de la Virgen</div>
+                  <div class="desc">Home to what is said to be the Holy Grail. Climb the Miguelete tower for a 360° view of the old town's terracotta roofs.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Llonja.jpg/1280px-Llonja.jpg" alt="La Lonja">
+                <div class="body">
+                  <div class="name">La Lonja de la Seda</div>
+                  <div class="desc">UNESCO-listed Gothic silk exchange — the twisted columns of the trading hall are one of Europe's great interiors.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Puerta_de_los_Serranos%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_86.JPG/1280px-Puerta_de_los_Serranos%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_86.JPG" alt="Torres de Serranos">
+                <div class="body">
+                  <div class="name">Torres de Serranos</div>
+                  <div class="desc">Climb the 14th-century medieval gate for one of the best free views over the city and the Turia gardens.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Jard%C3%AD_del_T%C3%BAria_de_Val%C3%A8ncia%2C_riuet.JPG/1280px-Jard%C3%AD_del_T%C3%BAria_de_Val%C3%A8ncia%2C_riuet.JPG" alt="Turia Gardens">
+                <div class="body">
+                  <div class="name">Turia Gardens</div>
+                  <div class="desc">A nine-kilometer park in the bed of a drained river — the best way to cross the city on foot or by rented bike.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Malvarrosa_Beach%2C_Valencia%2C_Spain_%2829812271043%29.jpg/1280px-Malvarrosa_Beach%2C_Valencia%2C_Spain_%2829812271043%29.jpg" alt="Malvarrosa Beach">
+                <div class="body">
+                  <div class="name">Playa de la Malvarrosa</div>
+                  <div class="desc">Long, flat city beach lined with paella restaurants. Casa Carmela here is widely considered the best paella in town.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-section">
+            <h4>Where to eat paella</h4>
+            <p>Valencia <em>invented</em> paella — eat it at lunch (never dinner) and look for a wood-fire kitchen. Recommended: <strong>Casa Carmela</strong> (Malvarrosa, classic), <strong>El Paeller</strong>, <strong>Navarro</strong> (central old town), and <strong>Restaurante Levante</strong> in nearby Benisanó for an out-of-town pilgrimage.</p>
+          </div>
+
+          <div class="tip-box">
+            <div class="tip-label">Tip for three days</div>
+            <p>One day for the old town, one day for the City of Arts and the beach, one day for a long lunch and the Turia gardens. Don't over-plan — Valencia rewards slowness.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DAY 4 - Valencia rest -->
+    <div class="day-block">
+      <aside class="day-marker">
+        <div class="daynum">Day 04</div>
+        <div class="daydate">May 19</div>
+        <div class="dayweek">Tuesday</div>
+      </aside>
+      <article class="day-card">
+        <div class="day-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/01_Paella_Valenciana_original.jpg/1280px-01_Paella_Valenciana_original.jpg" alt="Paella Valenciana">
+          <div class="label"><div class="meta">Valencia · day two</div><div class="city">Old Town &amp; the Market</div></div>
+        </div>
+        <div class="day-body">
+          <p style="font-family: 'Cormorant Garamond', serif; font-size: 21px; font-style: italic; color: var(--ink-soft); margin-bottom: 24px;">A walking day. Start at the Mercado Central, work through the old quarter, and end with paella where the Valencians eat it — by the water.</p>
+          <div class="day-section">
+            <h4>Suggested order</h4>
+            <div class="stops-list">
+              <div class="stop"><div class="pin">1</div><div><div class="name">Mercado Central</div><div class="what">One of Europe's largest covered markets — go hungry, buy fruit, oranges, jamón. Open until ~2:30 pm.</div></div></div>
+              <div class="stop"><div class="pin">2</div><div><div class="name">La Lonja de la Seda</div><div class="what">Directly across from the market. Cool stone, twisted columns — a five-minute miracle.</div></div></div>
+              <div class="stop"><div class="pin">3</div><div><div class="name">Plaza de la Virgen &amp; the Cathedral</div><div class="what">The civic heart of the old town. The Miguelete bell tower has a steep but rewarding climb.</div></div></div>
+              <div class="stop"><div class="pin">4</div><div><div class="name">Mercado de Colón</div><div class="what">Modernist iron-and-tile market hall, now full of cafés — a perfect mid-afternoon stop for a horchata.</div></div></div>
+              <div class="stop"><div class="pin">5</div><div><div class="name">Late paella lunch on the beach</div><div class="what">Casa Carmela or Restaurante La Pepica on the Malvarrosa promenade.</div></div></div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DAY 5 - Valencia City of Arts -->
+    <div class="day-block">
+      <aside class="day-marker">
+        <div class="daynum">Day 05</div>
+        <div class="daydate">May 20</div>
+        <div class="dayweek">Wednesday</div>
+      </aside>
+      <article class="day-card">
+        <div class="day-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Hemispheric_-_Valencia%2C_Spain_-_Jan_2007.jpg/1280px-Hemispheric_-_Valencia%2C_Spain_-_Jan_2007.jpg" alt="Hemisfèric">
+          <div class="label"><div class="meta">Valencia · day three</div><div class="city">Modern Valencia</div></div>
+        </div>
+        <div class="day-body">
+          <p style="font-family: 'Cormorant Garamond', serif; font-size: 21px; font-style: italic; color: var(--ink-soft); margin-bottom: 24px;">Spend the morning in the Turia gardens — they end at the City of Arts and Sciences, which is the perfect afternoon destination.</p>
+          <div class="day-section">
+            <h4>The day</h4>
+            <div class="stops-list">
+              <div class="stop"><div class="pin">1</div><div><div class="name">Walk or cycle the Turia Gardens</div><div class="what">Rent a bike near Torres de Serranos and ride the full length — about 9 km, all flat, all in shade.</div></div></div>
+              <div class="stop"><div class="pin">2</div><div><div class="name">Ciudad de las Artes y las Ciencias</div><div class="what">The Hemisfèric, Príncipe Felipe museum, Oceanogràfic. Even the exterior is worth the visit — sit by the reflecting pools at sunset.</div></div></div>
+              <div class="stop"><div class="pin">3</div><div><div class="name">Last dinner in Valencia</div><div class="what">A quiet meal in the Ruzafa neighborhood — Valencia's most creative food district.</div></div></div>
+            </div>
+          </div>
+          <div class="tip-box">
+            <div class="tip-label">Pack for tomorrow</div>
+            <p>Tomorrow is the longest drive of the trip. Fill the tank tonight, pack snacks and water, and aim to leave Valencia by 8:30 am at the latest.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DAY 6 - Valencia to Ronda -->
+    <div class="day-block">
+      <aside class="day-marker">
+        <div class="daynum">Day 06</div>
+        <div class="daydate">May 21</div>
+        <div class="dayweek">Thursday</div>
+      </aside>
+      <article class="day-card">
+        <div class="day-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Ronda_-_View_from_Puente_Nuevo_-_5.jpg/1280px-Ronda_-_View_from_Puente_Nuevo_-_5.jpg" alt="Ronda Puente Nuevo">
+          <div class="label"><div class="meta">Valencia → Ronda · 1 night · longest drive</div><div class="city">The Long Day South</div></div>
+        </div>
+        <div class="day-body">
+
+          <div class="drive-info">
+            <div class="item"><div class="lbl">Distance</div><div class="val">~720 km</div></div>
+            <div class="item"><div class="lbl">Drive Time</div><div class="val">7 – 8 hrs (with stops)</div></div>
+            <div class="item"><div class="lbl">Road</div><div class="val">AP-7 → A-357 → A-367</div></div>
+          </div>
+
+          <div class="day-section">
+            <h4>Route — Treat it as a scenic day</h4>
+            <p>The day's only long drive. Take the <strong>AP-7 coastal motorway south</strong>, then turn inland from the Málaga coast on the <strong>A-357</strong> and <strong>A-367</strong> toward Ronda. The mountain section in the final hour is spectacular — pine forests, white villages on distant ridges, then Ronda appears on its cliff.</p>
+          </div>
+
+          <div class="day-section">
+            <h4>Pick one or two lunch / coffee stops</h4>
+            <div class="sight-grid">
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Nerja.jpg/1280px-Nerja.jpg" alt="Nerja">
+                <div class="body">
+                  <div class="name">Nerja</div>
+                  <div class="desc">A whitewashed coastal town with a famous balcony over the Mediterranean — a good legs-stretch stop.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Da_Gibralfaro_%28cropped%292.jpg/1280px-Da_Gibralfaro_%28cropped%292.jpg" alt="Málaga">
+                <div class="body">
+                  <div class="name">Málaga old town</div>
+                  <div class="desc">If you want a longer break — old town tapas and the Alcazaba in under two hours.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-section">
+            <h4>Arriving in Ronda</h4>
+            <p>Arrive by late afternoon and walk straight to the <strong>Puente Nuevo</strong> — the great bridge spanning the 100-meter tajo. Continue along the cliff to the <strong>Mirador de Aldehuela</strong> and the <strong>Plaza de Toros</strong> (Spain's oldest bullring). Sunset over the gorge is the moment everyone comes for.</p>
+          </div>
+
+          <div class="tip-box">
+            <div class="tip-label">Tip for the drive</div>
+            <p>Don't try to add Granada or Sevilla as a stop — it's tempting, but it ruins the day. Save them for a future trip and arrive in Ronda relaxed.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DAY 7 - Ronda to Arcos via white villages -->
+    <div class="day-block">
+      <aside class="day-marker">
+        <div class="daynum">Day 07</div>
+        <div class="daydate">May 22</div>
+        <div class="dayweek">Friday</div>
+      </aside>
+      <article class="day-card">
+        <div class="day-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Setenil_de_las_Bodegas_-_Wallpaper.jpg/1280px-Setenil_de_las_Bodegas_-_Wallpaper.jpg" alt="Setenil de las Bodegas">
+          <div class="label"><div class="meta">Ronda → Arcos · via the white villages</div><div class="city">Pueblos Blancos</div></div>
+        </div>
+        <div class="day-body">
+
+          <div class="drive-info">
+            <div class="item"><div class="lbl">Distance</div><div class="val">~120 km (with detours)</div></div>
+            <div class="item"><div class="lbl">Drive Time</div><div class="val">2 – 3 hrs (with stops)</div></div>
+            <div class="item"><div class="lbl">Road</div><div class="val">A-374 + small roads</div></div>
+          </div>
+
+          <div class="day-section">
+            <h4>Route — The classic Pueblos Blancos drive</h4>
+            <p>One of the most photogenic short drives in Spain. Loop via <strong>Setenil</strong>, then <strong>Zahara</strong>, optionally <strong>Grazalema</strong>, before descending the <strong>A-374</strong> through the sierra into Arcos. Each village is 20–40 minutes apart on small but well-paved mountain roads.</p>
+          </div>
+
+          <div class="day-section">
+            <h4>The villages</h4>
+            <div class="sight-grid">
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Setenil_de_las_Bodegas_-_Wallpaper.jpg/1280px-Setenil_de_las_Bodegas_-_Wallpaper.jpg" alt="Setenil">
+                <div class="body">
+                  <div class="name">Setenil de las Bodegas</div>
+                  <div class="desc">Houses built directly under an overhanging rock face. Walk the Calle Cuevas del Sol and stop for a coffee under the stone.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Alcazaba_and_Town_%281%29.jpg/1280px-Alcazaba_and_Town_%281%29.jpg" alt="Zahara de la Sierra">
+                <div class="body">
+                  <div class="name">Zahara de la Sierra</div>
+                  <div class="desc">A hilltop village above a turquoise reservoir, crowned by a Moorish castle. The mirador at the entrance is the photo.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TejadosGrazalema.jpg/1280px-TejadosGrazalema.jpg" alt="Grazalema">
+                <div class="body">
+                  <div class="name">Grazalema (optional)</div>
+                  <div class="desc">Tucked into the sierra, famous for the highest rainfall in Spain and its hand-woven wool blankets. A good lunch stop.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Arcos_de_la_Frontera_-_001_%2830591512202%29.jpg/1280px-Arcos_de_la_Frontera_-_001_%2830591512202%29.jpg" alt="Arcos de la Frontera">
+                <div class="body">
+                  <div class="name">Arcos de la Frontera</div>
+                  <div class="desc">Tonight's stop. The whole old town stands on a cliff above the Guadalete. Plaza del Cabildo at sunset is unmissable.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tip-box">
+            <div class="tip-label">Tip for Arcos</div>
+            <p>Arcos transforms after the day-trippers leave. The narrow streets of the casco antiguo are best walked between 7 and 9 pm — quiet, golden, and almost yours alone.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DAY 8 - Arcos to Cordoba via Antequera -->
+    <div class="day-block">
+      <aside class="day-marker">
+        <div class="daynum">Day 08</div>
+        <div class="daydate">May 23</div>
+        <div class="dayweek">Saturday</div>
+      </aside>
+      <article class="day-card">
+        <div class="day-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Rocks_El_Torcal_de_Antequera_karst_Andalusia_Spain.jpg/1280px-Rocks_El_Torcal_de_Antequera_karst_Andalusia_Spain.jpg" alt="El Torcal de Antequera">
+          <div class="label"><div class="meta">Arcos → Córdoba · via Antequera &amp; El Torcal</div><div class="city">Karst &amp; Olive Country</div></div>
+        </div>
+        <div class="day-body">
+
+          <div class="drive-info">
+            <div class="item"><div class="lbl">Distance</div><div class="val">~270 km</div></div>
+            <div class="item"><div class="lbl">Drive Time</div><div class="val">2.5 – 3.5 hrs (with stops)</div></div>
+            <div class="item"><div class="lbl">Road</div><div class="val">A-384 → A-45</div></div>
+          </div>
+
+          <div class="day-section">
+            <h4>Route — Through the heart of Andalucía</h4>
+            <p>Leave Arcos on the <strong>A-384</strong> toward Antequera/Campillos through endless olive groves and gentle sierras, then north on the <strong>A-45</strong> to Córdoba. Much prettier than racing up the A-92/A-4 corridor.</p>
+          </div>
+
+          <div class="day-section">
+            <h4>Stops</h4>
+            <div class="sight-grid">
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Antequera_Gesamtansicht2004.jpg/1280px-Antequera_Gesamtansicht2004.jpg" alt="Antequera">
+                <div class="body">
+                  <div class="name">Antequera</div>
+                  <div class="desc">An overlooked gem — Alcazaba, a generous old town, and the UNESCO-listed dolmens just outside. Excellent for a midday lunch.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Rocks_El_Torcal_de_Antequera_karst_Andalusia_Spain.jpg/1280px-Rocks_El_Torcal_de_Antequera_karst_Andalusia_Spain.jpg" alt="El Torcal">
+                <div class="body">
+                  <div class="name">El Torcal de Antequera</div>
+                  <div class="desc">A landscape of weathered karst limestone — short loop walks of 1.5 to 3 km from the visitor center. Genuinely unlike anywhere else in Spain.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-section">
+            <h4>Arriving in Córdoba</h4>
+            <p>Arrive late afternoon. Park at the hotel and walk straight to the <strong>Roman Bridge</strong> for the classic view of the Mezquita over the river. Save the interior of the Mezquita itself for tomorrow morning, when the light through the arches is incomparable.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DAY 9 - Cordoba day -->
+    <div class="day-block">
+      <aside class="day-marker">
+        <div class="daynum">Day 09</div>
+        <div class="daydate">May 24</div>
+        <div class="dayweek">Sunday</div>
+      </aside>
+      <article class="day-card">
+        <div class="day-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg" alt="Mezquita de Córdoba">
+          <div class="label"><div class="meta">Córdoba · day one</div><div class="city">The Mezquita</div></div>
+        </div>
+        <div class="day-body">
+          <p style="font-family: 'Cormorant Garamond', serif; font-size: 21px; font-style: italic; color: var(--ink-soft); margin-bottom: 24px;">The day belongs to the Mezquita and the old Jewish Quarter — one of the great Islamic monuments of the world, surrounded by streets that have barely changed in centuries.</p>
+
+          <div class="day-section">
+            <h4>The essentials</h4>
+            <div class="sight-grid">
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg" alt="Mezquita-Catedral">
+                <div class="body">
+                  <div class="name">Mezquita-Catedral</div>
+                  <div class="desc">856 columns, red-and-white striped arches, a Renaissance cathedral plunged into the middle. Book the earliest slot — go before the crowds.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Puente_Romano_Cordoba.jpg/1280px-Puente_Romano_Cordoba.jpg" alt="Roman Bridge">
+                <div class="body">
+                  <div class="name">Roman Bridge &amp; Calahorra Tower</div>
+                  <div class="desc">Walk across at golden hour — the Mezquita's silhouette over the Guadalquivir is one of Spain's most famous views.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Cordoba-6_%2848026780817%29.jpg/1280px-Cordoba-6_%2848026780817%29.jpg" alt="Alcázar gardens">
+                <div class="body">
+                  <div class="name">Alcázar de los Reyes Cristianos</div>
+                  <div class="desc">Royal palace and gardens — best visited late afternoon when the fountains catch low sun.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="day-section">
+            <h4>The Jewish Quarter</h4>
+            <p>The Judería is a maze of narrow whitewashed streets, plant-filled patios, and a small 14th-century synagogue. In May, the famous <strong>Patios de Córdoba</strong> may still be open — flower-stuffed inner courtyards that locals open to visitors each spring.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DAY 10 - Cordoba day trip -->
+    <div class="day-block">
+      <aside class="day-marker">
+        <div class="daynum">Day 10</div>
+        <div class="daydate">May 25</div>
+        <div class="dayweek">Monday</div>
+      </aside>
+      <article class="day-card">
+        <div class="day-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Salon_Rico_1.jpg/1280px-Salon_Rico_1.jpg" alt="Medina Azahara">
+          <div class="label"><div class="meta">Córdoba · last day</div><div class="city">One Day Trip</div></div>
+        </div>
+        <div class="day-body">
+          <p style="font-family: 'Cormorant Garamond', serif; font-size: 21px; font-style: italic; color: var(--ink-soft); margin-bottom: 24px;">Pick a single excursion — don't try to do all three. A slow last day is the right ending for the trip.</p>
+
+          <div class="day-section">
+            <h4>Three excellent options</h4>
+            <div class="sight-grid">
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Salon_Rico_1.jpg/1280px-Salon_Rico_1.jpg" alt="Medina Azahara">
+                <div class="body">
+                  <div class="name">Medina Azahara</div>
+                  <div class="desc">The ruined 10th-century caliphal city, 8 km outside town. UNESCO site, half-day visit including the museum.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Priego_de_C%C3%B3rdoba_%2825992045644%29_%28cropped%29.jpg/1280px-Priego_de_C%C3%B3rdoba_%2825992045644%29_%28cropped%29.jpg" alt="Priego de Córdoba">
+                <div class="body">
+                  <div class="name">Priego de Córdoba</div>
+                  <div class="desc">An hour east — Andalusian baroque at its peak, with fountains, balconies, and the cliff-edge Barrio de la Villa.</div>
+                </div>
+              </div>
+              <div class="sight">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Priego_de_C%C3%B3rdoba_%2825992045644%29_%28cropped%29.jpg/1280px-Priego_de_C%C3%B3rdoba_%2825992045644%29_%28cropped%29.jpg" alt="Montilla wine">
+                <div class="body">
+                  <div class="name">Montilla wine country</div>
+                  <div class="desc">South of Córdoba — fortified Montilla-Moriles wines, similar to sherry but unique to here. Several bodegas welcome visitors.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tip-box">
+            <div class="tip-label">Tip for the last evening</div>
+            <p>Eat early. Find a small tavern off Plaza de la Corredera, order salmorejo, flamenquín, and a glass of Montilla. The trip is best ended quietly, in a corner of a city that's already become familiar.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- DRIVING ADVICE -->
+<section id="tips" class="advice">
+  <div class="wrap">
+    <div class="section-kicker">For the Road</div>
+    <h2 class="section-title">Driving notes &amp; <em>local wisdom</em>.</h2>
+
+    <div class="advice-grid">
+      <div class="advice-card">
+        <h3>Roads to Prefer</h3>
+        <ul>
+          <li><strong>N-420</strong> (Cuenca → Albarracín) — the prettiest inland drive of the trip.</li>
+          <li><strong>A-374</strong> (Ronda → Arcos) — the Pueblos Blancos route, slow and gorgeous.</li>
+          <li>Mountain roads around <strong>Málaga/Ronda</strong> — empty, scenic, well-paved.</li>
+          <li>The small roads near <strong>Zahara &amp; Grazalema</strong> — Spain at its rural best.</li>
+        </ul>
+      </div>
+      <div class="advice-card">
+        <h3>Roads to Avoid</h3>
+        <ul>
+          <li>Long stretches of <strong>AP highways</strong> when there's a scenic alternative — they're fast but boring, and most are tolled.</li>
+          <li>Late-day arrivals into historic centers — old-town streets get tighter the later it gets.</li>
+          <li>Adding "just one more" stop on Day 6 (Valencia → Ronda). The day is already long.</li>
+        </ul>
+      </div>
+      <div class="advice-card">
+        <h3>Parking &amp; Practicalities</h3>
+        <ul>
+          <li>Historic centers in <strong>Ronda, Arcos, Córdoba, Cuenca</strong> and Valencia's old town are difficult to park in. Use hotel parking whenever offered.</li>
+          <li>Most historic-center hotels can give a permit for a one-time drop-off through the pedestrian zone.</li>
+          <li>Fill up the tank before mountain stretches — rural gas stations close on Sundays in much of Spain.</li>
+          <li>Spanish lunch is <strong>2 – 4 pm</strong>, dinner is <strong>9 – 11 pm</strong>. Plan accordingly.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING NOTE -->
+<section class="closing">
+  <div class="wrap">
+    <div class="orn" style="color: var(--gold);">For Dad</div>
+    <h2>An unhurried road, a <em>well-laid table</em>, and ten evenings to remember.</h2>
+    <p>This is a trip built for slowness: long lunches in plazas you've never heard of, white villages that empty out at sunset, and roads that take the scenic way for no reason except that the scenery is the point. Drive carefully. Eat well. Take photos of everything — and of nothing.</p>
+    <div class="sig">¡Buen viaje! · May 2026</div>
+  </div>
+</section>
+
+<footer class="tiny">
+  Built with love · Photography from Wikimedia Commons (CC-licensed contributors)
+</footer>
+
+</body>
+</html>
